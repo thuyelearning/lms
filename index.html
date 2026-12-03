@@ -12,7 +12,9 @@ a{color:#0E6B63}a:hover{color:#0A524C}
 </style>
 </head>
 <body>
-<div style="font-family: 'Inter', system-ui, sans-serif; color: #1B2430; background: #F4F7F9; line-height: 1.6">
+<nav id="topnav" aria-label="Điều hướng"><div class="in"><a class="brand" href="#top">Nguyễn Thanh Thùy</a><div class="links"><a href="#khoa-hoc">Khóa học</a><a href="#video">Video bài giảng</a><a href="#chuong-trinh">Lập trình cho trẻ</a><a href="#lms">Quản lý LMS</a><a href="#kinh-nghiem">Kinh nghiệm</a><a href="#nang-luc">Kỹ năng</a></div></div><div class="bar" id="pbar"></div></nav>
+<button id="totop" type="button" aria-label="Lên đầu trang">Lên đầu ↑</button>
+<div id="top" style="font-family: 'Inter', system-ui, sans-serif; color: #1B2430; background: #F4F7F9; line-height: 1.6">
 
 <div style="background: #FFFFFF; padding: 80px 24px 72px; border-bottom: 1px solid #DCE3EA">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
@@ -58,7 +60,7 @@ a{color:#0E6B63}a:hover{color:#0A524C}
 
 <div style="padding: 32px 24px 0">
 <div style="max-width: 1120px; margin: 0 auto">
-<h3 style="margin: 0; font-size: 24px; line-height: 1.3; font-weight: 600">Dự án thiết kế khóa học</h3>
+<h3 id="khoa-hoc" style="margin: 0; font-size: 24px; line-height: 1.3; font-weight: 600">Dự án thiết kế khóa học</h3>
 <p style="margin: 8px 0 0; font-size: 16px; color: #4A5565; max-width: 860px">Ba khóa tiêu biểu trong số các khóa tôi đã thiết kế. Đây là các khóa tự học cho giáo viên trên LMS Cohota, cùng hình thức: tự học trên E-learning, gặp trainer để giải đáp thắc mắc. Hoàn thành khi đạt 3 bài đánh giá: bài tập thực hành và bài kiểm tra cuối khóa đạt từ 70% điểm tối đa, bài thực hành giảng dạy được đánh giá Đạt.</p>
 </div>
 </div>
@@ -105,7 +107,18 @@ a{color:#0E6B63}a:hover{color:#0A524C}
 </figure>
 <figure style="flex: 1 1 360px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 8px">
 <img src="assets/lesson-yolobit-giao-dien.jpg" alt="Trang bài học Giao diện lập trình và các khối lệnh với sơ đồ chú thích" style="width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid #DCE3EA">
-<figcaption style="font-size: 14px; color: #4A5565">Bài “Giao diện lập trình và các khối lệnh lập trình”: sơ đồ chú thích 3 khu vực chính của phần mềm, làm bằng H5P tương tác: người học nhấp vào các biểu tượng (i) để xem chi tiết từng chức năng.</figcaption>
+<figcaption style="font-size: 14px; color: #4A5565">Bài “Giao diện lập trình và các khối lệnh lập trình”: sơ đồ chú thích 3 khu vực chính của phần mềm, làm bằng H5P tương tác (bản chạy được ở bên dưới).</figcaption>
+</figure>
+</div>
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; color: #0E6B63; margin-top: 8px">BÀI TẬP TƯƠNG TÁC H5P TRONG KHÓA (THỬ TRỰC TIẾP)</div>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px">
+<iframe src="https://h5p.cohota.com/h5p/14839" title="Giao diện lập trình OhStem" loading="lazy" allowfullscreen allow="autoplay *; encrypted-media *" style="width: 100%; height: 520px; border: 1px solid #DCE3EA; border-radius: 8px; background: #FFFFFF"></iframe>
+<figcaption style="font-size: 14px; color: #4A5565">Giao diện lập trình OhStem: nhấp vào các biểu tượng (i) để xem chi tiết từng chức năng.</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px">
+<iframe src="https://h5p.cohota.com/h5p/189" title="Input - Output" loading="lazy" allowfullscreen allow="autoplay *" style="width: 100%; height: 1700px; border: 1px solid #DCE3EA; border-radius: 8px; background: #FFFFFF"></iframe>
+<figcaption style="font-size: 14px; color: #4A5565">Bài tập tương tác “Input - Output”: người học tự làm trực tiếp trên bài.</figcaption>
 </figure>
 </div>
 </div>
@@ -153,7 +166,7 @@ a{color:#0E6B63}a:hover{color:#0A524C}
 
 <div style="padding: 32px 24px 0">
 <div style="max-width: 1120px; margin: 0 auto">
-<h3 style="margin: 0; font-size: 24px; line-height: 1.3; font-weight: 600">Dự án sản xuất video bài giảng</h3>
+<h3 id="video" style="margin: 0; font-size: 24px; line-height: 1.3; font-weight: 600">Dự án sản xuất video bài giảng</h3>
 </div>
 </div>
 <div style="padding: 24px">
@@ -169,7 +182,7 @@ a{color:#0E6B63}a:hover{color:#0A524C}
 <div style="font-size: 16px; color: #4A5565"><strong style="color: #1B2430">Vai trò:</strong> Biên soạn tài liệu, xây dựng chương trình, ghi hình và dựng video bài giảng</div>
 </div>
 <p style="margin: 0; font-size: 17px; max-width: 760px">Các bài học ngắn cho học sinh tiểu học trên nền tảng Hoc247 Kids. Mỗi bài chia mốc thời gian rõ ràng (giới thiệu, nội dung, tổng kết, luyện tập), dùng nhận diện hình ảnh thống nhất với logo, nền hoạt hình và slide màu sắc. Nhấn vào ảnh hoặc nút bên dưới để xem video bài giảng.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div class="g2" style="display: flex; flex-wrap: wrap; gap: 16px">
 <div style="flex: 1 1 240px; min-width: 0; background: #F4F7F9; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 6px">
 <a href="https://drive.google.com/file/d/1ETtcyuxL8t2697Fr-5ovXdmCgjV0tqWi/view" class="vid" data-id="1ETtcyuxL8t2697Fr-5ovXdmCgjV0tqWi" aria-label="Xem video Lập trình Python" style="position: relative; display: block; margin-bottom: 8px"><img src="assets/hoc247-python.jpg" alt="Khung hình video bài Lập trình Python" style="width: 100%; height: auto; display: block; border-radius: 8px"><span style="position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(18,32,43,0.72); display: flex; align-items: center; justify-content: center"><span style="width: 0; height: 0; margin-left: 5px; border-style: solid; border-width: 12px 0 12px 20px; border-color: transparent transparent transparent #FFFFFF"></span></span></a>
 <div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; color: #0E6B63">LẬP TRÌNH</div>
@@ -204,7 +217,7 @@ a{color:#0E6B63}a:hover{color:#0A524C}
 
 <div style="padding: 32px 24px 0">
 <div style="max-width: 1120px; margin: 0 auto">
-<h3 style="margin: 0; font-size: 24px; line-height: 1.3; font-weight: 600">Dự án thiết kế chương trình lập trình</h3>
+<h3 id="chuong-trinh" style="margin: 0; font-size: 24px; line-height: 1.3; font-weight: 600">Dự án thiết kế chương trình lập trình</h3>
 </div>
 </div>
 <div style="padding: 24px 24px 80px">
@@ -215,7 +228,7 @@ a{color:#0E6B63}a:hover{color:#0A524C}
 <div style="font-size: 16px; line-height: 1.6; color: #4A5565">Vai trò: Thiết kế lộ trình học tập và giáo án sáu khóa C101 đến C202</div>
 <div style="font-size: 17px; line-height: 1.65; color: #4A5565">Lộ trình lập trình cho trẻ nhỏ, đi từ ScratchJr đến Scratch và Tynker. Mỗi khóa có mục tiêu, dự án và các khối lệnh cần học cho từng buổi, viết song ngữ Anh – Việt để giáo viên dùng ngay trong lớp.</div>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 16px"><div style="flex: 1 1 150px; background: #F4F7F9; border: 1px solid #DCE3EA; border-radius: 12px; padding: 16px"><div style="font-size: 22px; font-weight: 700; color: #0E6B63">C101</div><div style="font-size: 15px; font-weight: 600; margin-top: 2px">ScratchJr</div><div style="font-size: 14px; color: #4A5565">6–8 tuổi</div></div><div style="flex: 1 1 150px; background: #F4F7F9; border: 1px solid #DCE3EA; border-radius: 12px; padding: 16px"><div style="font-size: 22px; font-weight: 700; color: #0E6B63">C102</div><div style="font-size: 15px; font-weight: 600; margin-top: 2px">ScratchJr</div><div style="font-size: 14px; color: #4A5565">6–8 tuổi</div></div><div style="flex: 1 1 150px; background: #F4F7F9; border: 1px solid #DCE3EA; border-radius: 12px; padding: 16px"><div style="font-size: 22px; font-weight: 700; color: #0E6B63">C103</div><div style="font-size: 15px; font-weight: 600; margin-top: 2px">Scratch</div><div style="font-size: 14px; color: #4A5565">6–9 tuổi</div></div><div style="flex: 1 1 150px; background: #F4F7F9; border: 1px solid #DCE3EA; border-radius: 12px; padding: 16px"><div style="font-size: 22px; font-weight: 700; color: #0E6B63">C104</div><div style="font-size: 15px; font-weight: 600; margin-top: 2px">Scratch</div><div style="font-size: 14px; color: #4A5565">6–9 tuổi</div></div><div style="flex: 1 1 150px; background: #F4F7F9; border: 1px solid #DCE3EA; border-radius: 12px; padding: 16px"><div style="font-size: 22px; font-weight: 700; color: #0E6B63">C201</div><div style="font-size: 15px; font-weight: 600; margin-top: 2px">Tynker</div><div style="font-size: 14px; color: #4A5565">8–11 tuổi</div></div><div style="flex: 1 1 150px; background: #F4F7F9; border: 1px solid #DCE3EA; border-radius: 12px; padding: 16px"><div style="font-size: 22px; font-weight: 700; color: #0E6B63">C202</div><div style="font-size: 15px; font-weight: 600; margin-top: 2px">Tynker</div><div style="font-size: 14px; color: #4A5565">8–11 tuổi</div></div></div>
+<div class="g3" style="display: flex; flex-wrap: wrap; gap: 16px"><div style="flex: 1 1 150px; background: #F4F7F9; border: 1px solid #DCE3EA; border-radius: 12px; padding: 16px"><div style="font-size: 22px; font-weight: 700; color: #0E6B63">C101</div><div style="font-size: 15px; font-weight: 600; margin-top: 2px">ScratchJr</div><div style="font-size: 14px; color: #4A5565">6–8 tuổi</div></div><div style="flex: 1 1 150px; background: #F4F7F9; border: 1px solid #DCE3EA; border-radius: 12px; padding: 16px"><div style="font-size: 22px; font-weight: 700; color: #0E6B63">C102</div><div style="font-size: 15px; font-weight: 600; margin-top: 2px">ScratchJr</div><div style="font-size: 14px; color: #4A5565">6–8 tuổi</div></div><div style="flex: 1 1 150px; background: #F4F7F9; border: 1px solid #DCE3EA; border-radius: 12px; padding: 16px"><div style="font-size: 22px; font-weight: 700; color: #0E6B63">C103</div><div style="font-size: 15px; font-weight: 600; margin-top: 2px">Scratch</div><div style="font-size: 14px; color: #4A5565">6–9 tuổi</div></div><div style="flex: 1 1 150px; background: #F4F7F9; border: 1px solid #DCE3EA; border-radius: 12px; padding: 16px"><div style="font-size: 22px; font-weight: 700; color: #0E6B63">C104</div><div style="font-size: 15px; font-weight: 600; margin-top: 2px">Scratch</div><div style="font-size: 14px; color: #4A5565">6–9 tuổi</div></div><div style="flex: 1 1 150px; background: #F4F7F9; border: 1px solid #DCE3EA; border-radius: 12px; padding: 16px"><div style="font-size: 22px; font-weight: 700; color: #0E6B63">C201</div><div style="font-size: 15px; font-weight: 600; margin-top: 2px">Tynker</div><div style="font-size: 14px; color: #4A5565">8–11 tuổi</div></div><div style="flex: 1 1 150px; background: #F4F7F9; border: 1px solid #DCE3EA; border-radius: 12px; padding: 16px"><div style="font-size: 22px; font-weight: 700; color: #0E6B63">C202</div><div style="font-size: 15px; font-weight: 600; margin-top: 2px">Tynker</div><div style="font-size: 14px; color: #4A5565">8–11 tuổi</div></div></div>
 <div style="display: flex; flex-direction: column">
 <div style="padding: 14px 0; border-top: 1px solid #DCE3EA"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #4A5565">Quy mô một khóa</div><div style="font-size: 16px; line-height: 1.6; margin-top: 4px">12 buổi, mỗi buổi 1,5 giờ, tổng 18 giờ; lớp 6 học sinh với 1 giáo viên</div></div>
 <div style="padding: 14px 0; border-top: 1px solid #DCE3EA"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #4A5565">Mỗi buổi gồm</div><div style="font-size: 16px; line-height: 1.6; margin-top: 4px">Mục tiêu song ngữ, dự án sản phẩm và các khối lệnh học trong buổi</div></div>
@@ -230,7 +243,7 @@ a{color:#0E6B63}a:hover{color:#0A524C}
 <div style="display: flex; flex-wrap: wrap; gap: 8px"><div style="flex: 10 1 0; min-width: 70px; background: #B9DAD6; padding: 12px 10px; border-radius: 8px; color: #1B2430"><div style="font-size: 14px; font-weight: 600">Khởi động</div><div style="font-size: 13px">10 phút</div></div><div style="flex: 15 1 0; min-width: 70px; background: #8CC3BC; padding: 12px 10px; border-radius: 8px; color: #1B2430"><div style="font-size: 14px; font-weight: 600">Giới thiệu</div><div style="font-size: 13px">15 phút</div></div><div style="flex: 35 1 0; min-width: 70px; background: #0E6B63; padding: 12px 10px; border-radius: 8px; color: #FFFFFF"><div style="font-size: 14px; font-weight: 600">Thực hành</div><div style="font-size: 13px">35 phút</div></div><div style="flex: 15 1 0; min-width: 70px; background: #8CC3BC; padding: 12px 10px; border-radius: 8px; color: #1B2430"><div style="font-size: 14px; font-weight: 600">Chia sẻ</div><div style="font-size: 13px">15 phút</div></div><div style="flex: 10 1 0; min-width: 70px; background: #B9DAD6; padding: 12px 10px; border-radius: 8px; color: #1B2430"><div style="font-size: 14px; font-weight: 600">Bài tập</div><div style="font-size: 13px">10 phút</div></div><div style="flex: 5 1 0; min-width: 70px; background: #DCE3EA; padding: 12px 10px; border-radius: 8px; color: #1B2430"><div style="font-size: 14px; font-weight: 600">Tổng kết</div><div style="font-size: 13px">5 phút</div></div></div>
 <div style="font-size: 15px; line-height: 1.6; color: #4A5565">Lấy từ giáo án bài 1 “Hello ScratchJr!”: khởi động bằng trò chơi giới thiệu bản thân; giới thiệu dự án và cho học sinh dự đoán từ sản phẩm hoàn chỉnh; thực hành từng bước trên máy tính bảng kèm phần mở rộng; chia sẻ sản phẩm bằng câu hỏi gợi mở; rồi làm bài tập và tổng kết.</div>
 </div>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px; max-width: 560px">
+<figure style="margin: 0 auto; width: 100%; display: flex; flex-direction: column; gap: 10px; max-width: 560px">
 <img src="assets/sylvan-hello-scratchjr.jpg" alt="Sản phẩm hoàn chỉnh bài Hello ScratchJr! với bốn nhân vật trên nền rừng và đoạn lệnh của chú bướm" style="width: 100%; height: auto; border: 1px solid #DCE3EA; border-radius: 12px; display: block">
 <figcaption style="font-size: 14px; line-height: 1.5; color: #4A5565">Sản phẩm hoàn chỉnh của bài 1: bốn nhân vật trên nền rừng, mỗi nhân vật có đoạn lệnh di chuyển riêng (ảnh là đoạn lệnh của chú bướm).</figcaption>
 </figure>
@@ -239,7 +252,7 @@ a{color:#0E6B63}a:hover{color:#0A524C}
 
 <div style="padding: 32px 24px 0">
 <div style="max-width: 1120px; margin: 0 auto">
-<h3 style="margin: 0; font-size: 24px; line-height: 1.3; font-weight: 600">Dự án vận hành và quản lý hệ thống LMS</h3>
+<h3 id="lms" style="margin: 0; font-size: 24px; line-height: 1.3; font-weight: 600">Dự án vận hành và quản lý hệ thống LMS</h3>
 </div>
 </div>
 <div style="padding: 24px">
@@ -306,7 +319,7 @@ a{color:#0E6B63}a:hover{color:#0A524C}
 <div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; flex-direction: column; gap: 12px">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: #0E6B63">KINH NGHIỆM</div>
-<h2 style="margin: 0; font-size: 36px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Hành trình nghề nghiệp</h2>
+<h2 id="kinh-nghiem" style="margin: 0; font-size: 36px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Hành trình nghề nghiệp</h2>
 </div>
 <div style="display: flex; flex-direction: column">
 <div style="padding: 22px 0; border-top: 1px solid #DCE3EA; display: flex; flex-direction: column; gap: 4px">
@@ -334,7 +347,7 @@ a{color:#0E6B63}a:hover{color:#0A524C}
 <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; flex-direction: column; gap: 12px">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: #0E6B63">CÔNG CỤ &amp; KỸ NĂNG</div>
-<h2 style="margin: 0; font-size: 36px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Năng lực chính</h2>
+<h2 id="nang-luc" style="margin: 0; font-size: 36px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Năng lực chính</h2>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 10px">
 <span style="font-size: 15px; font-weight: 500; padding: 8px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE3EA">LMS Cohota</span>
@@ -369,6 +382,46 @@ a{color:#0E6B63}a:hover{color:#0A524C}
 
 </div>
 <style>
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:76px}
+#topnav{position:sticky;top:0;z-index:900;background:rgba(255,255,255,0.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid #DCE3EA;font-family:Inter,system-ui,sans-serif}
+#topnav .in{max-width:1120px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:20px;min-height:56px}
+#topnav .brand{font-weight:700;font-size:15px;color:#1B2430;text-decoration:none;white-space:nowrap}
+#topnav .links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+#topnav .links::-webkit-scrollbar{display:none}
+#topnav .links a{font-size:14px;font-weight:600;color:#4A5565;text-decoration:none;padding:8px 12px;border-radius:999px;white-space:nowrap;transition:background .2s,color .2s}
+#topnav .links a:hover{background:#E6F2F0;color:#0E6B63}
+#topnav .links a.on{background:#0E6B63;color:#fff}
+#topnav .bar{height:3px;background:#0E6B63;width:0;transition:width .1s linear}
+@media(max-width:720px){#topnav .brand{display:none}#topnav .links{margin-left:0}}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+.g2>div,.g3>div,.lift{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.g2>div:hover,.g3>div:hover,.lift:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(27,36,48,0.10)}
+.g3>div:hover{border-color:#0E6B63}
+a.vid img,a.vid span{transition:transform .3s ease,background .2s ease}
+a.vid:hover img{transform:scale(1.02)}
+a.vid:hover>span{background:#0E6B63!important;transform:scale(1.12)}
+a.vid{overflow:hidden;border-radius:8px}
+a.vidlink:hover{text-decoration:underline!important}
+figure img.zoomable{cursor:zoom-in;transition:transform .25s ease,box-shadow .25s ease}
+figure img.zoomable:hover{transform:scale(1.015);box-shadow:0 10px 24px rgba(27,36,48,0.14)}
+a[href^="mailto"],a[href^="tel"]{transition:transform .2s,box-shadow .2s}
+a[href^="mailto"]:hover,a[href^="tel"]:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(27,36,48,0.10)}
+#totop{position:fixed;right:20px;bottom:20px;z-index:900;min-width:44px;min-height:44px;padding:0 16px;border:0;border-radius:999px;background:#0E6B63;color:#fff;font:600 14px Inter,sans-serif;cursor:pointer;box-shadow:0 8px 20px rgba(14,107,99,0.35);opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s}
+#totop.show{opacity:1;pointer-events:auto;transform:none}
+#vmodal.img .ratio{aspect-ratio:auto;background:#fff}
+#vmodal.img .ratio img{display:block;width:100%;height:auto;max-height:82vh;object-fit:contain;background:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}*{transition:none!important}}
+</style>
+<style>
+.g2,.g3{width:100%;box-sizing:border-box}
+.g2>div,.g3>div{box-sizing:border-box}
+.g2>div{flex:0 0 calc(50% - 8px)!important;max-width:calc(50% - 8px)}
+.g3>div{flex:0 0 calc(33.333% - 11px)!important;max-width:calc(33.333% - 11px)}
+@media(max-width:720px){.g2>div{flex-basis:100%!important;max-width:100%}.g3>div{flex-basis:calc(50% - 8px)!important;max-width:calc(50% - 8px)}}
+</style>
+<style>
 #vmodal{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:rgba(18,32,43,0.82);padding:24px;box-sizing:border-box}
 #vmodal.open{display:flex}
 #vmodal .box{position:relative;width:min(960px,100%);background:#000;border-radius:12px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,0.5)}
@@ -382,10 +435,10 @@ a{color:#0E6B63}a:hover{color:#0A524C}
 <script>
 (function(){
   var m=document.getElementById('vmodal'),r=m.querySelector('.ratio');
-  function open(id,t){
+  function open(id,t,src){
     var f=document.createElement('iframe');
-    f.src='https://drive.google.com/file/d/'+id+'/preview';
-    f.allow='autoplay; fullscreen';f.allowFullscreen=true;f.title=t||'Video';
+    f.src=src||('https://drive.google.com/file/d/'+id+'/preview');
+    f.allow='autoplay; fullscreen; encrypted-media';f.allowFullscreen=true;f.title=t||'Video';
     r.innerHTML='';r.appendChild(f);m.classList.add('open');document.body.style.overflow='hidden';
   }
   function close(){m.classList.remove('open');r.innerHTML='';document.body.style.overflow='';}
@@ -401,8 +454,57 @@ a{color:#0E6B63}a:hover{color:#0A524C}
       e.preventDefault();open(a.dataset.id,a.textContent);
     });
   });
+  document.querySelectorAll('a.h5p').forEach(function(a){
+    a.addEventListener('click',function(e){
+      if(e.ctrlKey||e.metaKey||e.shiftKey||e.button!==0)return;
+      e.preventDefault();open(null,a.getAttribute('aria-label')||'Bài tương tác H5P',a.dataset.embed);
+    });
+  });
   m.addEventListener('click',function(e){if(e.target===m||e.target.classList.contains('close'))close();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
+<script>
+(function(){
+  var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var sel='[style*="border-radius: 16px"],.g2>div,.g3>div,figure';
+  var els=[].slice.call(document.querySelectorAll(sel)).filter(function(e){return !e.closest('#vmodal')&&!e.closest('#topnav');});
+  els=els.filter(function(e){return !els.some(function(o){return o!==e&&o.contains(e)&&o.matches('figure,[style*="border-radius: 16px"]');});});
+  if('IntersectionObserver' in window&&!rm){
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:0.04,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(e){e.classList.add('rv');io.observe(e);});
+  }
+  document.querySelectorAll('[style*="border-radius: 12px"][style*="border: 1px solid #DCE3EA"]').forEach(function(e){if(!e.closest('.g3')&&!e.closest('#vmodal'))e.classList.add('lift');});
+  if(!rm&&'IntersectionObserver' in window){
+    var co=new IntersectionObserver(function(es){es.forEach(function(x){
+      if(!x.isIntersecting)return;co.unobserve(x.target);
+      var el=x.target,n=+el.dataset.n,suf=el.dataset.s,t0=null;
+      function step(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1100);el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(step);}
+      requestAnimationFrame(step);});},{threshold:0.6});
+    document.querySelectorAll('div').forEach(function(d){
+      if(d.children.length===0){var m=d.textContent.trim().match(/^([1-9]\d*)(\+?)$/);var fs=parseFloat(getComputedStyle(d).fontSize);
+        if(m&&fs>=28){d.dataset.n=m[1];d.dataset.s=m[2];co.observe(d);}}});
+  }
+  var links=[].slice.call(document.querySelectorAll('#topnav .links a')),bar=document.getElementById('pbar'),tt=document.getElementById('totop');
+  var targets=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function onScroll(){
+    var y=window.scrollY,h=document.documentElement.scrollHeight-innerHeight;
+    bar.style.width=(h>0?y/h*100:0)+'%';
+    tt.classList.toggle('show',y>800);
+    var cur=-1;targets.forEach(function(t,i){if(t&&t.getBoundingClientRect().top<=140)cur=i;});
+    links.forEach(function(a,i){var was=a.classList.contains('on');a.classList.toggle('on',i===cur);if(i===cur&&!was){var c=a.parentNode;c.scrollLeft=a.offsetLeft-c.clientWidth/2+a.clientWidth/2;}});
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  tt.addEventListener('click',function(){scrollTo({top:0,behavior:rm?'auto':'smooth'});});
+  var m=document.getElementById('vmodal'),r=m.querySelector('.ratio');
+  document.querySelectorAll('figure img').forEach(function(img){
+    if(img.closest('a'))return;img.classList.add('zoomable');
+    img.addEventListener('click',function(){
+      var c=document.createElement('img');c.src=img.src;c.alt=img.alt;
+      r.innerHTML='';r.appendChild(c);m.classList.add('open','img');document.body.style.overflow='hidden';
+    });
+  });
+  new MutationObserver(function(){if(!m.classList.contains('open')&&m.classList.contains('img'))m.classList.remove('img');}).observe(m,{attributes:true,attributeFilter:['class']});
 })();
 </script>
 </body>
